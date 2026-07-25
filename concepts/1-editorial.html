@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept 1 — EDITORIAL</title>
+<style>
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-latin-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-latin-italic-var.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:InterVar;src:url(../fonts/inter-latin-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{margin:0;box-sizing:border-box}
+:root{--paper:#f4f0e6;--ink:#111013;--ember:#ff5c1c}
+body{background:var(--paper);color:var(--ink);font-family:InterVar,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+
+/* ------- masthead ------- */
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:2px solid var(--ink);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.bar .no{color:var(--ember)}
+
+/* ------- giant masked name ------- */
+.mast{padding:2vw 0 0;border-bottom:2px solid var(--ink)}
+.mast h1{
+  font-family:Fraunces,serif;font-weight:600;
+  font-size:clamp(4rem,17.5vw,17rem);line-height:.78;text-align:center;letter-spacing:-.02em;
+  background:url(../assets/img/midtown-sunset-glow-2000.jpg) center 38%/cover no-repeat;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  padding:0 2vw .5vw;
+}
+.mast .sub{display:flex;justify-content:space-between;padding:0 24px 14px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+
+/* ------- marquee ------- */
+.marquee{border-bottom:2px solid var(--ink);background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-block;padding:12px 0;font-family:Fraunces,serif;font-style:italic;font-size:1.15rem;animation:mq 22s linear infinite}
+.marquee b{color:var(--ember);font-family:InterVar;font-style:normal;font-size:.8rem;letter-spacing:.25em;vertical-align:middle;margin:0 18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ------- collage ------- */
+.collage{position:relative;min-height:120vh;padding:9vw 6vw 12vw}
+.ghost{position:absolute;inset:auto 0 4vw 0;font-family:Fraunces,serif;font-weight:700;font-size:clamp(6rem,22vw,22rem);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(17,16,19,.22);text-align:center;pointer-events:none;user-select:none}
+.card{position:absolute;background:#fff;padding:14px 14px 44px;box-shadow:0 24px 60px rgba(17,16,19,.28);transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.card:hover{transform:scale(1.04) rotate(0deg)!important;z-index:9}
+.card figcaption{position:absolute;bottom:12px;left:16px;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.card .num{position:absolute;bottom:12px;right:16px;font-family:Fraunces,serif;font-style:italic;color:var(--ember)}
+.c1{width:min(34vw,430px);left:6vw;top:4vw;transform:rotate(-4deg)}
+.c2{width:min(30vw,380px);right:8vw;top:1vw;transform:rotate(3deg)}
+.c3{width:min(38vw,500px);left:29vw;top:16vw;transform:rotate(-1deg);z-index:2}
+.c4{width:min(26vw,330px);right:3vw;top:30vw;transform:rotate(-6deg)}
+.c5{width:min(28vw,360px);left:3vw;top:34vw;transform:rotate(5deg)}
+.stamp{position:absolute;right:10vw;top:56vw;width:130px;height:130px;border-radius:50%;background:var(--ember);color:var(--paper);display:grid;place-items:center;text-align:center;font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;transform:rotate(12deg);line-height:1.7;box-shadow:0 16px 40px rgba(255,92,28,.35)}
+
+/* ------- footer strip ------- */
+.foot{border-top:2px solid var(--ink);display:flex;justify-content:space-between;align-items:center;padding:18px 22px;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;font-weight:600;background:var(--paper);position:relative;z-index:3}
+.foot a{color:var(--ember)}
+@media(max-width:700px){
+  .mast h1{font-size:19.5vw;letter-spacing:-.04em}
+  .mast .sub{flex-direction:column;gap:4px;align-items:center;text-align:center;padding-top:10px}
+  .collage{min-height:0;padding:10vw 5vw;display:grid;gap:26px}
+  .card{position:static;width:100%!important;transform:rotate(-2deg)}
+  .card:nth-child(odd){transform:rotate(2deg)}
+  .ghost{display:none}
+  .stamp{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="bar"><span>Vol. 01 — Portfolio</span><span class="no">N°1 “EDITORIAL”</span><span>New York City</span></div>
+
+<header class="mast">
+  <h1>ARIANNA</h1>
+  <div class="sub"><span>Photographer</span><span>Est. NYC</span><span>Golden Hour Dept.</span></div>
+</header>
+
+<div class="marquee"><div class="track">
+  chasing the light across New York <b>✦</b> cityscapes <b>✦</b> quiet moments <b>✦</b> the geometry in between <b>✦</b>
+  chasing the light across New York <b>✦</b> cityscapes <b>✦</b> quiet moments <b>✦</b> the geometry in between <b>✦</b>
+</div></div>
+
+<section class="collage">
+  <div class="ghost">NYC</div>
+  <figure class="card c1"><img src="../assets/img/empire-ember-sunset-1200.jpg" alt=""><figcaption>Empire, on fire</figcaption><span class="num">01</span></figure>
+  <figure class="card c2"><img src="../assets/img/one-wtc-cables-1200.jpg" alt=""><figcaption>Through the cables</figcaption><span class="num">02</span></figure>
+  <figure class="card c3"><img src="../assets/img/bridge-watcher-goldenhour-1200.jpg" alt=""><figcaption>The watcher</figcaption><span class="num">03</span></figure>
+  <figure class="card c4"><img src="../assets/img/vizcaya-spiral-stair-1200.jpg" alt=""><figcaption>Down the spiral</figcaption><span class="num">04</span></figure>
+  <figure class="card c5"><img src="../assets/img/skyline-nightfall-1200.jpg" alt=""><figcaption>Last ember</figcaption><span class="num">05</span></figure>
+  <div class="stamp">Shot on<br>location<br>· NYC ·</div>
+</section>
+
+<div class="foot"><span>Arianna — selected work</span><a href="#">@instagram</a><span>Scroll for more ↓</span></div>
+
+</body>
+</html>

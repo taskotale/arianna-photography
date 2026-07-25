@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+node_modules/
+.netlify/
+
+# Full-resolution source photos — kept locally only.
+# The site loads the optimized copies in assets/img/, so these don't need to
+# be published (they're ~168 MB and are Arianna's print-quality originals).
+# Keep a backup somewhere safe: they're the input to scripts/optimize-images.sh.
+assets/originals/

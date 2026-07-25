@@ -1,0 +1,27 @@
+# Netlify configuration for Arianna's portfolio.
+# This is a plain static site — no build step, so we just publish the folder.
+
+[build]
+  publish = "."
+  command = ""
+
+# Long-cache the fingerprint-free static assets. Images/fonts rarely change;
+# if you replace a photo with the SAME filename, do a fresh deploy (Netlify
+# invalidates on deploy) or rename the file.
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Sensible security headers.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"

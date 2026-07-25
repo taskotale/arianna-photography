@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept 3 — EMBER</title>
+<style>
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-latin-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-latin-italic-var.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:InterVar;src:url(../fonts/inter-latin-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{margin:0;box-sizing:border-box}
+:root{--bg:#08070b;--ink:#f2ede2;--ember:#ff7a2f;--violet:#7b4dff}
+body{background:var(--bg);color:var(--ink);font-family:InterVar,system-ui,sans-serif;overflow-x:hidden;min-height:100vh}
+
+/* ambient glow orbs */
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.5;z-index:0;pointer-events:none}
+.o1{width:55vw;height:55vw;left:-18vw;top:-12vw;background:radial-gradient(circle,var(--ember),transparent 65%);animation:drift 13s ease-in-out infinite alternate}
+.o2{width:44vw;height:44vw;right:-14vw;bottom:-14vw;background:radial-gradient(circle,var(--violet),transparent 65%);animation:drift 17s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(6vw,4vh) scale(1.12)}}
+
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 30px;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(242,237,226,.75)}
+.top b{color:var(--ember)}
+
+/* hero type */
+.hero{position:relative;z-index:2;padding:5vh 30px 4vh;text-align:left}
+.hero h1{font-family:Fraunces,serif;font-weight:250;font-size:clamp(4rem,15vw,15rem);line-height:.82;letter-spacing:-.01em}
+.hero h1 .fill{display:block}
+.hero h1 .stroke{display:block;color:transparent;-webkit-text-stroke:1.5px rgba(242,237,226,.85);margin-left:.62em}
+.hero h1 .stroke i{font-style:italic;-webkit-text-stroke:0;color:var(--ember)}
+.hero p{margin-top:3.4vh;max-width:34ch;font-size:1rem;line-height:1.7;color:rgba(242,237,226,.78)}
+
+/* film strip */
+.stripwrap{position:relative;z-index:2;margin-top:4vh;padding-bottom:7vh}
+.hint{padding:0 30px 14px;font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:rgba(242,237,226,.5)}
+.strip{display:flex;gap:26px;overflow-x:auto;padding:20px 30px 40px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.ph{flex:0 0 auto;width:min(64vw,330px);scroll-snap-align:center;position:relative;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.ph.land{width:min(84vw,520px)}
+.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.ph.land img{aspect-ratio:3/2}
+.ph::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:0 26px 70px -18px rgba(255,122,47,.55);opacity:0;transition:opacity .5s}
+.ph:hover{transform:translateY(-12px) rotate(-1.2deg)}
+.ph:hover::after{opacity:1}
+.ph span{position:absolute;left:0;bottom:-26px;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:rgba(242,237,226,.6)}
+.ph em{position:absolute;top:10px;right:12px;font-family:Fraunces,serif;font-style:italic;color:var(--ink);text-shadow:0 2px 14px rgba(0,0,0,.8)}
+
+.cta{position:relative;z-index:2;display:flex;gap:16px;padding:0 30px 9vh;flex-wrap:wrap}
+.pill{padding:15px 30px;border-radius:100px;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;font-weight:650}
+.pill.a{background:linear-gradient(100deg,var(--ember),#ffb35c);color:#160b04;box-shadow:0 14px 44px -10px rgba(255,122,47,.6)}
+.pill.b{color:var(--ink);border:1px solid rgba(242,237,226,.3)}
+
+/* grain */
+.grain{position:fixed;inset:-100%;z-index:5;pointer-events:none;opacity:.3;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media(max-width:700px){.hero h1 .stroke{margin-left:.2em}}
+</style>
+</head>
+<body>
+
+<div class="orb o1"></div><div class="orb o2"></div><div class="grain"></div>
+
+<div class="top"><span>Arianna</span><span><b>Concept N°3</b> — “Ember”</span><span>NYC</span></div>
+
+<header class="hero">
+  <h1>
+    <span class="fill">CHASING</span>
+    <span class="stroke">THE <i>LIGHT</i></span>
+  </h1>
+  <p>Arianna photographs New York in the ten minutes before the city admits it's night — and wherever else the light leads.</p>
+</header>
+
+<div class="stripwrap">
+  <p class="hint">— Drag / scroll the strip</p>
+  <div class="strip">
+    <figure class="ph"><img src="../assets/img/empire-ember-sunset-1200.jpg" alt=""><em>01</em><span>Empire, on fire</span></figure>
+    <figure class="ph land"><img src="../assets/img/midtown-sunset-glow-1200.jpg" alt=""><em>02</em><span>Midtown burn</span></figure>
+    <figure class="ph"><img src="../assets/img/one-wtc-cables-1200.jpg" alt=""><em>03</em><span>Through the cables</span></figure>
+    <figure class="ph"><img src="../assets/img/empire-purple-dusk-1200.jpg" alt=""><em>04</em><span>Purple hour</span></figure>
+    <figure class="ph land"><img src="../assets/img/golden-hour-shore-1200.jpg" alt=""><em>05</em><span>Gold water</span></figure>
+    <figure class="ph"><img src="../assets/img/vizcaya-spiral-stair-1200.jpg" alt=""><em>06</em><span>The spiral</span></figure>
+    <figure class="ph"><img src="../assets/img/storm-skyline-rocks-1200.jpg" alt=""><em>07</em><span>Storm light</span></figure>
+  </div>
+</div>
+
+<div class="cta">
+  <a class="pill a" href="#">Book a shoot</a>
+  <a class="pill b" href="#">@instagram</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       REPLACE-ME checklist (see README.md):
+       1. Instagram URL  (search for  instagram.com )
+       2. Email address  (search for  arianna@example.com )
+       3. Last name / full name, if you want it shown
+       4. og:url + og:image absolute URL after you know the domain
+       ============================================================ -->
+
+  <title>Arianna — New York Photographer</title>
+  <meta name="description" content="Arianna is a New York City photographer chasing the light across the city — burning skylines, landmarks framed in steel, and quiet golden-hour moments.">
+  <meta name="theme-color" content="#08070b">
+  <link rel="canonical" href="/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arianna — New York Photographer">
+  <meta property="og:description" content="Chasing the light across New York.">
+  <meta property="og:image" content="og-image.jpg">
+  <meta property="og:url" content="/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arianna — New York Photographer">
+  <meta name="twitter:description" content="Chasing the light across New York.">
+  <meta name="twitter:image" content="og-image.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+
+  <div class="orb orb--ember" aria-hidden="true"></div>
+  <div class="orb orb--violet" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand">Arianna</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== HERO — one full-screen photograph =========== -->
+    <section class="hero">
+      <div class="hero__media">
+        <picture>
+          <!-- wide screens: landscape skyline -->
+          <source media="(min-width:700px)" type="image/webp" srcset="assets/img/midtown-sunset-glow-1200.webp 1200w, assets/img/midtown-sunset-glow-2000.webp 2000w" sizes="100vw">
+          <source media="(min-width:700px)" srcset="assets/img/midtown-sunset-glow-1200.jpg 1200w, assets/img/midtown-sunset-glow-2000.jpg 2000w" sizes="100vw">
+          <!-- phones: the fiery vertical -->
+          <source type="image/webp" srcset="assets/img/empire-ember-sunset-1200.webp 1200w, assets/img/empire-ember-sunset-2000.webp 2000w" sizes="100vw">
+          <img src="assets/img/empire-ember-sunset-2000.jpg" srcset="assets/img/empire-ember-sunset-1200.jpg 1200w, assets/img/empire-ember-sunset-2000.jpg 2000w" sizes="100vw" width="4000" height="6000" alt="The New York City skyline silhouetted against a fiery sunset" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+
+      <div class="hero__inner">
+        <h1 class="title">
+          <span class="solid">CHASING</span>
+          <span class="hollow">THE <i>LIGHT</i></span>
+        </h1>
+        <p class="hero__tag">Arianna photographs New York in the ten minutes before the city admits it's night — and wherever else the light leads.</p>
+        <p class="hero__meta"><span>New York City</span><span class="dot"></span><span>Photographer</span></p>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="line"></span>
+      </div>
+    </section>
+
+    <!-- ==================== Statement ==================== -->
+    <section class="statement reveal" id="work">
+      <h2 class="big">Some cities <em>pose</em>.<br><span class="hollow">New York just burns.</span></h2>
+      <p>A running collection — the city at its softest hours, landmarks caught inside bridge cables, and the still geometry of old rooms. Drag the strips, tap any frame to open it full size.</p>
+    </section>
+
+    <!-- ==================== Reel I ==================== -->
+    <section class="reel">
+      <div class="reel__head reveal">
+        <h3 class="reel__title">I. The Last <em>Light</em></h3>
+        <p class="reel__meta"><span class="rule"></span><span>Drag →</span></p>
+      </div>
+      <div class="strip" role="region" aria-label="The Last Light — photographs">
+        <figure class="shot" data-name="empire-ember-sunset">
+          <button class="shot__btn" type="button" aria-label="View larger: The Empire State Building silhouetted against a fiery orange sunset over Manhattan">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EAB0QAQACAgMBAQAAAAAAAAAAAAEAAgMREiExYUH/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/EABcRAQEBAQAAAAAAAAAAAAAAAAACARH/2gAMAwEAAhEDEQA/AM62PUU07leS2Mx8ywnx9iOdLG9gfYeUao4g2oG+jwguwPwhCUF//9k=')">
+              <span class="shot__no">01</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/empire-ember-sunset-1200.webp 1200w, assets/img/empire-ember-sunset-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/empire-ember-sunset-1200.jpg" srcset="assets/img/empire-ember-sunset-1200.jpg 1200w, assets/img/empire-ember-sunset-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="The Empire State Building silhouetted against a fiery orange sunset over Manhattan" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Empire, on fire</span>
+          </button>
+        </figure>
+        <figure class="shot shot--wide" data-name="midtown-sunset-glow">
+          <button class="shot__btn" type="button" aria-label="View larger: The Midtown Manhattan skyline under a burning orange sunset">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMBBAX/xAAfEAEAAgEEAwEAAAAAAAAAAAABABECAxIhMRMiQWH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABEVH/2gAMAwEAAhEDEQA/AM8NPdt3F1d/IvPLRBvM7qUjD9ZKcctw2rtnDV01fYhFeIob7LhHUv/Z')">
+              <span class="shot__no">02</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/midtown-sunset-glow-1200.webp 1200w, assets/img/midtown-sunset-glow-2000.webp 2000w" sizes="(min-width:900px) 560px, 88vw">
+                <img class="shot__img" src="assets/img/midtown-sunset-glow-1200.jpg" srcset="assets/img/midtown-sunset-glow-1200.jpg 1200w, assets/img/midtown-sunset-glow-2000.jpg 2000w" sizes="(min-width:900px) 560px, 88vw" width="6000" height="4000" alt="The Midtown Manhattan skyline under a burning orange sunset" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Midtown, burning</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="empire-purple-dusk">
+          <button class="shot__btn" type="button" aria-label="View larger: The Empire State Building glowing above Midtown Manhattan at purple dusk">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIBAwX/xAAeEAABBQACAwAAAAAAAAAAAAABAAIDESEEMVFhkf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAEREv/aAAwDAQACEQMRAD8AyjBQ6VL4txLNyZZKBFAAZ59pTO/KGUBSeqq4h5v4lLjiEIFf/9k=')">
+              <span class="shot__no">03</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/empire-purple-dusk-1200.webp 1200w, assets/img/empire-purple-dusk-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/empire-purple-dusk-1200.jpg" srcset="assets/img/empire-purple-dusk-1200.jpg 1200w, assets/img/empire-purple-dusk-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="3931" height="5897" alt="The Empire State Building glowing above Midtown Manhattan at purple dusk" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Purple hour</span>
+          </button>
+        </figure>
+        <figure class="shot shot--wide" data-name="skyline-twilight-streak">
+          <button class="shot__btn" type="button" aria-label="View larger: The Manhattan skyline in silhouette beneath a violet twilight sky">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMBBAX/xAAdEAACAgIDAQAAAAAAAAAAAAAAAQIREiETUVKR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEQEh/9oADAMBAAIRAxEAPwDI4lQuUFV6K2cvT+kW6q9DdPDcU9oBSb7AqJj/2Q==')">
+              <span class="shot__no">04</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/skyline-twilight-streak-1200.webp 1200w, assets/img/skyline-twilight-streak-2000.webp 2000w" sizes="(min-width:900px) 560px, 88vw">
+                <img class="shot__img" src="assets/img/skyline-twilight-streak-1200.jpg" srcset="assets/img/skyline-twilight-streak-1200.jpg 1200w, assets/img/skyline-twilight-streak-2000.jpg 2000w" sizes="(min-width:900px) 560px, 88vw" width="6000" height="4000" alt="The Manhattan skyline in silhouette beneath a violet twilight sky" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Violet over the river</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="skyline-nightfall">
+          <button class="shot__btn" type="button" aria-label="View larger: The last ember of daylight behind the Manhattan skyline at nightfall">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAECAwX/xAAbEAEAAgIDAAAAAAAAAAAAAAAAARICERMhUf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAARES/9oADAMBAAIRAxEAPwDEqUxCjkytbfaNsvZDmlsIAGL/2Q==')">
+              <span class="shot__no">05</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/skyline-nightfall-1200.webp 1200w, assets/img/skyline-nightfall-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/skyline-nightfall-1200.jpg" srcset="assets/img/skyline-nightfall-1200.jpg 1200w, assets/img/skyline-nightfall-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="The last ember of daylight behind the Manhattan skyline at nightfall" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Last ember</span>
+          </button>
+        </figure>
+        <figure class="shot shot--wide" data-name="midtown-golden-dusk">
+          <button class="shot__btn" type="button" aria-label="View larger: Golden evening light on the towers of Midtown Manhattan">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAANABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EACAQAAEEAgIDAQAAAAAAAAAAAAEAAgMRBCESFCIycYH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8AnOdI0bmb+G1ju83tDpbF7saXAYgNcpHGk6bRfm5TFXVLpQTbZ4a+BFC7EbfuUSFf/9k=')">
+              <span class="shot__no">06</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/midtown-golden-dusk-1200.webp 1200w, assets/img/midtown-golden-dusk-2000.webp 2000w" sizes="(min-width:900px) 560px, 88vw">
+                <img class="shot__img" src="assets/img/midtown-golden-dusk-1200.jpg" srcset="assets/img/midtown-golden-dusk-1200.jpg 1200w, assets/img/midtown-golden-dusk-2000.jpg 2000w" sizes="(min-width:900px) 560px, 88vw" width="6000" height="4000" alt="Golden evening light on the towers of Midtown Manhattan" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Gold on glass</span>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="break" data-name="bridge-watcher-goldenhour" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBv/EACQQAAEDAwIHAQAAAAAAAAAAAAEAAgMEESETUQUSIzEyQYKS/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAMQH/2gAMAwEAAhEDEQA/AGg4szT5PEl2DsFdJWUrrO1WC47XWZMuMtF9yEpmGLtaflTIVcxvNTAgHqe1VMGOdmKP8oQo0v/Z')" role="button" tabindex="0" aria-label="View larger: A woman watching the Manhattan Bridge and Lower Manhattan as the sun sets behind them">
+      <picture>
+        <source type="image/webp" srcset="assets/img/bridge-watcher-goldenhour-1200.webp 1200w, assets/img/bridge-watcher-goldenhour-2000.webp 2000w" sizes="100vw">
+        <img src="assets/img/bridge-watcher-goldenhour-1200.jpg" srcset="assets/img/bridge-watcher-goldenhour-1200.jpg 1200w, assets/img/bridge-watcher-goldenhour-2000.jpg 2000w" sizes="100vw" width="3883" height="5824" alt="A woman watching the Manhattan Bridge and Lower Manhattan as the sun sets behind them" loading="lazy" decoding="async">
+      </picture>
+      <div class="break__cap reveal">
+        <span class="no">07</span>
+        <p class="t">She watched the bridge<br>swallow the sun.</p>
+      </div>
+    </section>
+
+    <!-- ==================== Reel II ==================== -->
+    <section class="reel">
+      <div class="reel__head reveal">
+        <h3 class="reel__title">II. The <em>Geometry</em></h3>
+        <p class="reel__meta"><span class="rule"></span><span>Drag →</span></p>
+      </div>
+      <div class="strip" role="region" aria-label="The Geometry — photographs">
+        <figure class="shot" data-name="one-wtc-cables">
+          <button class="shot__btn" type="button" aria-label="View larger: One World Trade Center framed between the cables of the Brooklyn Bridge at blue hour">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAX/xAAkEAACAQIDCQAAAAAAAAAAAAABAgADBCExcQUREhMiM0FSof/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAABMf/aAAwDAQACEQMRAD8AyrHJxpGupY5SGzCOcwIB6ScdI9O2pJ8TUxKVmxWth6sPka1V1ChTuHCIQhC//9k=')">
+              <span class="shot__no">08</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/one-wtc-cables-1200.webp 1200w, assets/img/one-wtc-cables-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/one-wtc-cables-1200.jpg" srcset="assets/img/one-wtc-cables-1200.jpg 1200w, assets/img/one-wtc-cables-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="One World Trade Center framed between the cables of the Brooklyn Bridge at blue hour" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Through the cables</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="brooklyn-bridge-cables-flag">
+          <button class="shot__btn" type="button" aria-label="View larger: An American flag and stone tower seen through the Brooklyn Bridge's suspension cables">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAgADBf/EAB8QAAMAAQMFAAAAAAAAAAAAAAABAhEhMXEDEiIyQf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDn9BZdbfDK58nyFXaz201oFus76lShR6vgDeGRBa//2Q==')">
+              <span class="shot__no">09</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/brooklyn-bridge-cables-flag-1200.webp 1200w, assets/img/brooklyn-bridge-cables-flag-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/brooklyn-bridge-cables-flag-1200.jpg" srcset="assets/img/brooklyn-bridge-cables-flag-1200.jpg 1200w, assets/img/brooklyn-bridge-cables-flag-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="An American flag and stone tower seen through the Brooklyn Bridge's suspension cables" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Stars, stripes, steel</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="liberty-through-cables">
+          <button class="shot__btn" type="button" aria-label="View larger: The Statue of Liberty seen through the cables of the Brooklyn Bridge">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDBP/EAB4QAQADAAICAwAAAAAAAAAAAAEAAhEDBBIhQVGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDRdV8Dd+X6JDsANQMAiHZvWvoqr7VkOftcqm1r+SLPx3s7rsXkVyEIh//Z')">
+              <span class="shot__no">10</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/liberty-through-cables-1200.webp 1200w, assets/img/liberty-through-cables-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/liberty-through-cables-1200.jpg" srcset="assets/img/liberty-through-cables-1200.jpg 1200w, assets/img/liberty-through-cables-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="The Statue of Liberty seen through the cables of the Brooklyn Bridge" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Liberty, framed</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="manhattan-bridge-skyline">
+          <button class="shot__btn" type="button" aria-label="View larger: The Manhattan Bridge leading toward the Empire State Building by day">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAgP/xAAfEAACAQMFAQAAAAAAAAAAAAABAgADIUEEERIxYaH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEQMRAD8AxDLa/cjmhyIpT1ATlspa2TGVCuAzBSSM4hdKmSYPi28l6bHbv5CEC//Z')">
+              <span class="shot__no">11</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/manhattan-bridge-skyline-1200.webp 1200w, assets/img/manhattan-bridge-skyline-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/manhattan-bridge-skyline-1200.jpg" srcset="assets/img/manhattan-bridge-skyline-1200.jpg 1200w, assets/img/manhattan-bridge-skyline-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="The Manhattan Bridge leading toward the Empire State Building by day" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">The bridge, by day</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="vizcaya-stained-arch">
+          <button class="shot__btn" type="button" aria-label="View larger: Stained-glass doors and carved stone arches inside Vizcaya">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMCBP/EACAQAAIBAwQDAAAAAAAAAAAAAAECAAQRQQMSEyEUMZH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABcRAQEBAQAAAAAAAAAAAAAAAAARASH/2gAMAwEAAhEDEQA/AItXstOhNtxJF5amquRTvHYyMzhVQxAdFYYGBN6DKid2uQPUhOKUolDg3xL+Npqer/YiIx//2Q==')">
+              <span class="shot__no">12</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/vizcaya-stained-arch-1200.webp 1200w, assets/img/vizcaya-stained-arch-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/vizcaya-stained-arch-1200.jpg" srcset="assets/img/vizcaya-stained-arch-1200.jpg 1200w, assets/img/vizcaya-stained-arch-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="3971" height="5956" alt="Stained-glass doors and carved stone arches inside Vizcaya" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Stained light</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="vizcaya-spiral-stair">
+          <button class="shot__btn" type="button" aria-label="View larger: A stone spiral staircase winding down to a compass-rose mosaic">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAIDAAEFAQAAAAAAAAAAAAECAAMRIRITIjFBYf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAFxEBAAMAAAAAAAAAAAAAAAAAAAECEf/aAAwDAQACEQMRAD8Ana5VOHB+QaUtx1PTvvJPdUXYEMAfnzZpbRSoRjhkcVdVUdpjnK8CTuQSNAPiDzEQqZf/2Q==')">
+              <span class="shot__no">13</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/vizcaya-spiral-stair-1200.webp 1200w, assets/img/vizcaya-spiral-stair-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/vizcaya-spiral-stair-1200.jpg" srcset="assets/img/vizcaya-spiral-stair-1200.jpg 1200w, assets/img/vizcaya-spiral-stair-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="3257" height="4886" alt="A stone spiral staircase winding down to a compass-rose mosaic" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Down the spiral</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="vizcaya-courtyard">
+          <button class="shot__btn" type="button" aria-label="View larger: The planted courtyard of Vizcaya seen through its arches">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACAQAQACAQQCAwAAAAAAAAAAAAECEQADBBMxBRIUMkH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDHm1ZoO6D8sj23h0tVqXymnrD44g+8tVozk3XITI19SruswXqxJsRBMkbyTzvWMYQ6/9k=')">
+              <span class="shot__no">14</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/vizcaya-courtyard-1200.webp 1200w, assets/img/vizcaya-courtyard-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/vizcaya-courtyard-1200.jpg" srcset="assets/img/vizcaya-courtyard-1200.jpg 1200w, assets/img/vizcaya-courtyard-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="4000" height="6000" alt="The planted courtyard of Vizcaya seen through its arches" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">The courtyard</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="vizcaya-villa-doorway">
+          <button class="shot__btn" type="button" aria-label="View larger: The Vizcaya villa framed through a doorway across the water">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAX/xAAfEAACAgIBBQAAAAAAAAAAAAABAgADBBEhEhNBUVL/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDFpxWvUkOi6+jrcXZWa3KMQSp1sS1i2dtWGlIJ8xN56rnPsyaoKeJBjzCED//Z')">
+              <span class="shot__no">15</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/vizcaya-villa-doorway-1200.webp 1200w, assets/img/vizcaya-villa-doorway-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/vizcaya-villa-doorway-1200.jpg" srcset="assets/img/vizcaya-villa-doorway-1200.jpg 1200w, assets/img/vizcaya-villa-doorway-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="3613" height="5419" alt="The Vizcaya villa framed through a doorway across the water" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Framed twice</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="vizcaya-barge-arch">
+          <button class="shot__btn" type="button" aria-label="View larger: Vizcaya's carved stone barge framed by a green arch">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDBP/EACAQAAICAQQDAQAAAAAAAAAAAAECAAMRBBIxcSFBUWH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDLRoUtrDM2fPI9yGorFFhUEdTTXrRWgDIRnODEvtRnz9APH5MqhuOwRbGJI6hCB//Z')">
+              <span class="shot__no">16</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/vizcaya-barge-arch-1200.webp 1200w, assets/img/vizcaya-barge-arch-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/vizcaya-barge-arch-1200.jpg" srcset="assets/img/vizcaya-barge-arch-1200.jpg 1200w, assets/img/vizcaya-barge-arch-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="3828" height="5742" alt="Vizcaya's carved stone barge framed by a green arch" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">The barge</span>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="break" data-name="storm-skyline-rocks" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMBAgX/xAAeEAACAgICAwAAAAAAAAAAAAABAgARITESE0FRYf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEAAwAAAAAAAAAAAAAAAAAAARES/9oADAMBAAIRAxEAPwDOKmrzKk/IlRVns8HRqSrhb4vXvMWholFHFzWgKiix1eIQgg3/2Q==')" role="button" tabindex="0" aria-label="View larger: A lone figure on the rocks as a storm sky breaks over the Manhattan skyline">
+      <picture>
+        <source type="image/webp" srcset="assets/img/storm-skyline-rocks-1200.webp 1200w, assets/img/storm-skyline-rocks-2000.webp 2000w" sizes="100vw">
+        <img src="assets/img/storm-skyline-rocks-1200.jpg" srcset="assets/img/storm-skyline-rocks-1200.jpg 1200w, assets/img/storm-skyline-rocks-2000.jpg 2000w" sizes="100vw" width="3915" height="5872" alt="A lone figure on the rocks as a storm sky breaks over the Manhattan skyline" loading="lazy" decoding="async">
+      </picture>
+      <div class="break__cap reveal">
+        <span class="no">17</span>
+        <p class="t">Then the storm<br>broke over Manhattan.</p>
+      </div>
+    </section>
+
+    <!-- ==================== Reel III ==================== -->
+    <section class="reel">
+      <div class="reel__head reveal">
+        <h3 class="reel__title">III. The <em>Quiet</em></h3>
+        <p class="reel__meta"><span class="rule"></span><span>Drag →</span></p>
+      </div>
+      <div class="strip" role="region" aria-label="The Quiet — photographs">
+        <figure class="shot shot--wide" data-name="golden-hour-shore">
+          <button class="shot__btn" type="button" aria-label="View larger: Two figures on a rocky shore, silhouetted against golden water at sunset">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUBAgT/xAAmEAAABQIDCQAAAAAAAAAAAAAAAQIDEQQFEiJxFCEjMTJCYZGS/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAP/xAAYEQADAQEAAAAAAAAAAAAAAAAAElECAf/aAAwDAQACEQMRAD8AzLtTGLI4uNZElbKcj71eMQUodW3OBSk6GL7S9m4is0Ee/nAiuqVbkGh2xieg/sAVnVVBnJvr9gBdUNmH/9k=')">
+              <span class="shot__no">18</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/golden-hour-shore-1200.webp 1200w, assets/img/golden-hour-shore-2000.webp 2000w" sizes="(min-width:900px) 560px, 88vw">
+                <img class="shot__img" src="assets/img/golden-hour-shore-1200.jpg" srcset="assets/img/golden-hour-shore-1200.jpg 1200w, assets/img/golden-hour-shore-2000.jpg 2000w" sizes="(min-width:900px) 560px, 88vw" width="6000" height="4000" alt="Two figures on a rocky shore, silhouetted against golden water at sunset" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Gold water</span>
+          </button>
+        </figure>
+        <figure class="shot" data-name="vizcaya-sea-alcove">
+          <button class="shot__btn" type="button" aria-label="View larger: A green garden alcove opening onto Biscayne Bay">
+            <span class="shot__frame" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA0DASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAX/xAAfEAACAQQDAQEAAAAAAAAAAAABAgADBBEhEjFBEyL/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDMoWte5d1pMo47/RxI0lbfI53iWbKoaf0cHvAMSmCW37MySrsBgEj2HNlOj3swhFP/2Q==')">
+              <span class="shot__no">19</span>
+              <picture>
+                <source type="image/webp" srcset="assets/img/vizcaya-sea-alcove-1200.webp 1200w, assets/img/vizcaya-sea-alcove-2000.webp 2000w" sizes="(min-width:900px) 340px, 68vw">
+                <img class="shot__img" src="assets/img/vizcaya-sea-alcove-1200.jpg" srcset="assets/img/vizcaya-sea-alcove-1200.jpg 1200w, assets/img/vizcaya-sea-alcove-2000.jpg 2000w" sizes="(min-width:900px) 340px, 68vw" width="3971" height="5956" alt="A green garden alcove opening onto Biscayne Bay" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__cap">Out to the bay</span>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== About ==================== -->
+    <section class="about" id="about">
+      <figure class="about__portrait reveal">
+        <!-- Placeholder — swap for a real headshot of Arianna when you have one -->
+        <img src="assets/img/bridge-watcher-goldenhour-1200.jpg" width="3883" height="5824" alt="A figure watching the New York skyline at golden hour" loading="lazy" decoding="async">
+        <figcaption>New York · golden hour</figcaption>
+      </figure>
+
+      <div class="reveal">
+        <span class="kicker">About</span>
+        <h2>Arianna,<br><em>photographer</em></h2>
+        <p><strong>A New York City based photographer</strong> drawn to the ten minutes before the city admits it's night — the last ember behind the skyline, a landmark caught inside the cables of a bridge, a stranger small against the gold.</p>
+        <p>Her work is about looking twice: finding the frame inside the frame, the quiet figure inside the crowd, the geometry inside the chaos. Mostly self-taught and always shooting, she's building a body of work rooted in New York — and wherever else the light happens to lead.</p>
+
+        <dl class="facts">
+          <div><dt>New York</dt><dd>Based &amp; roaming</dd></div>
+          <div><dt>Golden hour</dt><dd>Preferred light</dd></div>
+          <div><dt>Now booking</dt><dd>Portraits · Events</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ==================== Contact ==================== -->
+    <section class="contact" id="contact">
+      <div class="reveal">
+        <span class="kicker">Contact</span>
+        <h2>Let's make<br><em>something</em>.</h2>
+        <p class="lead">Available for photography in New York City and beyond. For bookings, collaborations, or just to say hello —</p>
+        <div class="actions">
+          <!-- REPLACE with her Instagram profile -->
+          <a class="pill pill--ember" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <!-- REPLACE with her real email -->
+          <a class="pill pill--line" href="mailto:arianna@example.com">Email</a>
+        </div>
+
+        <!-- PRINTS HOOK (disabled) — uncomment to offer prints later:
+        <p class="prints-note">Prints of select work are available on request — <a href="mailto:arianna@example.com?subject=Print%20inquiry">inquire here</a>.</p>
+        -->
+      </div>
+
+      <!-- Free contact form via Netlify Forms (works once deployed on Netlify) -->
+      <form class="form reveal" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p hidden><label>Leave blank: <input name="bot-field"></label></p>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" name="message" placeholder="What are we shooting?" required></textarea>
+        </div>
+        <button class="form__submit" type="submit">Send</button>
+        <p class="form__note">Prefer email? Use the buttons on the left.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <a href="#top" class="brand">Arianna</a>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:arianna@example.com">Email</a>
+        <a href="#work">Work</a>
+      </div>
+      <p class="footer-fine">© <span id="year">2026</span> Arianna · Photographer, New York City · Made in NYC.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== Lightbox ==================== -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <span class="lb-count" aria-hidden="true"></span>
+    <button class="lb-btn lb-close" type="button" aria-label="Close viewer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="lightbox__stage">
+      <img class="lightbox__img" src="" alt="">
+    </div>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="lightbox__cap"></p>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
